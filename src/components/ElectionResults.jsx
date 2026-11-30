@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
 
 const results = {
-  status: 'Unofficial Results',
-  asOf: 'Unofficial results as of November 8, 2026, 4:02:28 PM PST. Pending certification by the Los Angeles County Registrar-Recorder/County Clerk.',
+  status: 'Final Certified Election Results',
+  asOf: 'Results as of November 27, 2026, 12:33:31 PM PST. Certified on November 27, 2026, by the Los Angeles County Registrar-Recorder/County Clerk.',
   candidates: [
-    { name: 'Huy “Henry” Nguyen', votes: 21083, percentage: 53.13, winner: true },
-    { name: 'Susana Gonzalez Edmond', votes: 18598, percentage: 46.87, winner: false },
+    { name: 'Huy “Henry” Nguyen', votes: 21388, percentage: 53.08, winner: true },
+    { name: 'Susana Gonzalez Edmond', votes: 18906, percentage: 46.92, winner: false },
   ],
 }
 
@@ -77,7 +77,7 @@ export default function ElectionResults() {
         </div>
 
         <p className="election-results__lead">
-          +{voteLead.toLocaleString('en-US')} <span>Vote Lead</span>
+          +{voteLead.toLocaleString('en-US')} <span>Vote Margin</span>
         </p>
         <p className="election-results__disclaimer">{results.asOf}</p>
       </div>
